@@ -1,0 +1,31 @@
+.navbar-brand img{
+width: 50px;
+border-radius: 50px;
+
+
+}
+
+
+.rafi{
+    background-color: rgb(203, 26, 55);
+}
+.progress{
+margin: 20px;
+
+}
+.mahmud{
+background-color: aqua;
+
+}
+.mahmud:hover{
+background-color: blue;
+
+}
+button{
+background-color: azure;
+border-radius: 20px;
+}
+button:hover{
+background-color: blue;
+border-radius: 20px;
+}
